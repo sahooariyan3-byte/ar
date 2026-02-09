@@ -1,0 +1,42 @@
+{
+  "name": "the-melody-corner-website",
+  "version": "1.0.0",
+  "description": "Premium 3D animated scrolling website for THE MELODY CORNER - a professional sound, DJ, lighting and electronic equipment shop",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server --port=3000 --host=localhost",
+    "build": "echo 'Build script would go here'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "3d-website",
+    "parallax-scrolling",
+    "threejs",
+    "gsap",
+    "animation",
+    "sound-equipment",
+    "dj-equipment",
+    "lighting",
+    "audio",
+    "electronics"
+  ],
+  "author": "Professional Developer",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.128.0",
+    "gsap": "^3.8.0"
+  },
+  "devDependencies": {
+    "serve": "^12.0.1",
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/the-melody-corner-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/user/the-melody-corner-website/issues"
+  },
+  "homepage": "https://github.com/user/the-melody-corner-website#readme"
+}
